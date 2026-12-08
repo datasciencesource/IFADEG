@@ -1,0 +1,7 @@
+expert,role,experience,installed_hadoop_nifi,w_K1_deployment,w_K2_component,w_K3_workflow,w_K4_speed,w_K5_resource,lambda_max,CR,Q1_K1_vs_K2,Q2_K1_vs_K3,Q3_K1_vs_K4,Q4_K1_vs_K5,Q5_K2_vs_K3,Q6_K2_vs_K4,Q7_K2_vs_K5,Q8_K3_vs_K4,Q9_K3_vs_K5,Q10_K4_vs_K5
+E1,IT Support,"I used to study with Linux and Big Data, but I don’t have much experience at workplace.",Yes,0.135,0.255,0.504,0.066,0.04,5.328,0.073,B slightly more,B more,A slightly more,A more,B slightly more,A more,A more,A much more,A much more,A slightly more
+E2,Lecturer,IT Officer=10 Years,Yes,0.224,0.267,0.147,0.138,0.224,6.991,0.444,A slightly more,B slightly more,A slightly more,B slightly more,A slightly more,A slightly more,A slightly more,B slightly more,B slightly more,Equal
+E3,Deputy Head of IT Department,IT 19,Yes,0.283,0.047,0.196,0.283,0.19,5.582,0.13,A more,A slightly more,Equal,Equal,B slightly more,B more,B more,B Slightly More,A slightly more,Equal
+E4,Head of TVET Office,IT 10 years,Yes,0.562,0.238,0.111,0.056,0.032,6.448,0.323,A much more,A much more,A much more,A much more,A much more,A more,A more,A much more,A slightly more,A more
+E5,Deputy Head of IT,Network Administrator,Yes,0.524,0.062,0.03,0.257,0.126,5.898,0.2,A much more,A much more,A more,A more,A more,B more,B more,B much more,B more,A more
+Group (geometric mean),,,,0.377,0.177,0.159,0.169,0.119,5.201,0.045,,,,,,,,,,
