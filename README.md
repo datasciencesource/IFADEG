@@ -2,7 +2,7 @@
 
 **IFADEG: An Integrated Framework for Automated Deployment and Evaluation of GUI-Based Big Data Applications**
 
-This repository contains the deployment scripts and the research instrument used in the IFADEG study.
+This repository contains the deployment scripts and the research instruments used in the IFADEG study.
 
 ## Contents
 
@@ -13,6 +13,8 @@ This repository contains the deployment scripts and the research instrument used
 | `experiment3/` | `e3_run.sh` for Experiment 3 (comparison with FADTESE) |
 | `IFADEG_items.md` | The 26 evaluation items (D1–D10, C1–C8, W1–W8) with verification methods and success criteria |
 | `IFADEG_Instrument1_blank.docx` | Blank IFADEG Research Instrument (recording form, one per run) |
+| `IFADEG_Instrument2_blank.docx` | Blank Instrument 2: fault-injection protocol (injection commands, timings and expected detecting items for F1–F10) |
+| `AHP_Expert_Questionnaire_blank.docx` | Blank AHP expert questionnaire (pairwise comparison of the five evaluation criteria) |
 
 ## Deployed software
 
